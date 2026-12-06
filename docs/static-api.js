@@ -116,8 +116,6 @@
 
       var idx = Math.min(state.round, preset.rounds.length - 1);
       var rd = preset.rounds[idx];
-      state.round += 1;
-
       var images = rd.images.map(function (img) {
         return {
           index: img.index,
@@ -130,6 +128,38 @@
           ms: 8000
         };
       });
+
+      // 轮次用尽后：从该场景的图片池里轮换，保证"换一批"每次都有变化
+      if (state.round >= preset.rounds.length) {
+        var pool = [];
+        preset.rounds.forEach(function (r2) { r2.images.forEach(function (im) { if (im.url) pool.push(im); }); });
+        var prevFirst = (state.lastUrls && state.lastUrls[0]) || '';
+        var start = (state.round * 3) % pool.length;
+        // 保证这一组的第一张和上一组不同，避免"换一批没变化"
+        for (var attempt = 0; attempt < pool.length; attempt++) {
+          var cand = (start + attempt) % pool.length;
+          if (pool[cand].url !== prevFirst) { start = cand; break; }
+        }
+        var picked = [];
+        for (var k = 0; k < 4; k++) {
+          picked.push(pool[(start + k) % pool.length]);
+        }
+        images = picked.map(function (im3, i2) {
+          return {
+            index: i2,
+            url: im3.url,
+            error: null,
+            style: im3.style,
+            quality: im3.quality,
+            prompt: im3.prompt,
+            model: 'cogview-3-flash',
+            ms: 8000
+          };
+        });
+      }
+
+      state.round += 1;
+      state.lastUrls = images.map(function (x) { return x.url; });
 
       var insight = rd.insight || { mode: 'explore', rationale: '演示数据' };
       // Q 值叠加本地反馈
@@ -169,7 +199,18 @@
   function doRefine(body) {
     return loadPresets().then(function () {
       var preset = pickPreset(body.subject || state.subject, body.sceneId || state.sceneId);
-      var alt = preset.rounds[preset.rounds.length - 1].images[body.index % 4];
+      var pool = [];
+      preset.rounds.forEach(function (r2) { r2.images.forEach(function (im) { if (im.url) pool.push(im); }); });
+
+      // 当前这一格显示的图（用来避免返回同一张）
+      var current = (state.lastUrls && state.lastUrls[body.index]) || '';
+      var candidates = pool.filter(function (x) { return x.url !== current; });
+      if (!candidates.length) candidates = pool;
+      state.slotTurn = state.slotTurn || {};
+      var turn = (state.slotTurn[body.index] || 0);
+      state.slotTurn[body.index] = turn + 1;
+      var alt = candidates[(turn + body.index) % candidates.length];
+
       var text = String(body.instruction || '').trim();
 
       state.instructions.push({ round: Math.max(1, state.round), text: text });
