@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: sceneshot
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: echo "no build step"
+    startCommand: node server.mjs
+    envVars:
+      - key: NODE_VERSION
+        value: 20.11.1
+      - key: HOST
+        value: 0.0.0.0
+      - key: MOCK
+        value: auto
+      - key: IMAGE_PROVIDER
+        value: auto
+      - key: IMAGE_CONCURRENCY
+        value: "1"
+      - key: DAILY_GENERATE_LIMIT
+        value: "200"
+      - key: DEEPSEEK_API_KEY
+        sync: false
+      - key: ZHIPU_API_KEY
+        sync: false

@@ -1,0 +1,13 @@
+{
+  "name": "sceneshot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "场景出图 · 电商文生图工作台（零依赖 Node 服务）",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

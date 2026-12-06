@@ -1,0 +1,13 @@
+# 密钥（绝对不要提交）
+.env
+.env.local
+
+# 运行时产物
+data/
+node_modules/
+_shots/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
