@@ -1,0 +1,708 @@
+{
+ "mug-white__0": {
+  "subject": "白色陶瓷马克杯",
+  "scene": "mug-white",
+  "rounds": [
+   {
+    "mode": "initial",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-white__0-r0-i1-v0.jpg",
+      "style": "简约高级",
+      "quality": "无水印",
+      "prompt": "纯白背景居中构图，白色陶瓷马克杯正面平视，杯身光洁细腻，柔和均匀的棚拍光，无杂乱阴影，简约高级的电商主图质感，干净利落，画面无水印。",
+      "filled": true
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-white__0-r0-i1.jpg",
+      "style": "简约高级",
+      "quality": "8K 超清",
+      "prompt": "纯白背景居中构图，白色陶瓷马克杯正面平视，杯身釉面细腻反光，柔和棚拍光勾勒轮廓，简约高级风格，8K超清呈现釉面微小质感与杯口细节。"
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-white__0-r0-i2.jpg",
+      "style": "商务质感",
+      "quality": "无水印",
+      "prompt": "纯白背景微侧三分构图，白色陶瓷马克杯置于浅灰台面，硬朗侧光塑造明暗层次，杯身哑光质感凸显，商务质感的电商主图，画面无水印。"
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-white__0-r0-i2-v0.jpg",
+      "style": "商务质感",
+      "quality": "8K 超清",
+      "prompt": "纯白背景微侧三分构图，白色陶瓷马克杯置于浅灰台面，硬朗侧光与柔和补光结合，商务质感风格，8K超清呈现杯身釉面颗粒与把手弧度细节。",
+      "filled": true
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 13,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "干净极简",
+       "quality": "8K 超清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "写实摄影",
+       "quality": "8K 超清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "光影柔和",
+       "quality": "主体居中",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "光影柔和",
+       "q": 1,
+       "knn": 1,
+       "score": 1
+      },
+      {
+       "word": "干净极简",
+       "q": 0,
+       "knn": 0.588,
+       "score": 0.3528
+      },
+      {
+       "word": "写实摄影",
+       "q": 0,
+       "knn": 0.588,
+       "score": 0.3528
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "纯白背景",
+       "q": 0.5,
+       "knn": 0.797,
+       "score": 0.8782
+      },
+      {
+       "word": "8K 超清",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "主体居中",
+       "q": 0,
+       "knn": 0.35,
+       "score": 0.21
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1624,
+    "usage": {
+     "input": 355,
+     "output": 196
+    },
+    "totalMs": 16818,
+    "okCount": 2
+   },
+   {
+    "mode": "reroll",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-white__0-r1-i0.jpg",
+      "style": "精致细节",
+      "quality": "8K 超清",
+      "prompt": "纯白背景电商主图，白色陶瓷马克杯正面微侧摆放，柔和均匀棚拍光，杯身釉面细腻反光，杯口与手柄细节清晰，8K超清画质，精致细节呈现，专业商品摄影。"
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-white__0-r1-i3-v1.jpg",
+      "style": "精致细节",
+      "quality": "主体居中",
+      "prompt": "纯白无缝背景，白色陶瓷马克杯严格居中构图，四周留白对称，柔和棚拍光勾勒釉面质感，精致细节刻画杯沿与手柄，标准电商主图视角。",
+      "filled": true
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-white__0-r1-i0-v1.jpg",
+      "style": "真实还原",
+      "quality": "8K 超清",
+      "prompt": "纯白背景电商主图，白色陶瓷马克杯正面微侧，真实还原釉面自然光泽与轻微质感，柔和棚拍光，8K超清画质，写实商品摄影，不夸张修饰。",
+      "filled": true
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-white__0-r1-i3.jpg",
+      "style": "真实还原",
+      "quality": "主体居中",
+      "prompt": "纯白无缝背景，白色陶瓷马克杯居中对称摆放，留白均衡，真实还原陶瓷本色与釉面质感，柔和均匀棚拍光，标准电商主图写实视角。"
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 14,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "干净极简",
+       "quality": "8K 超清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "写实摄影",
+       "quality": "8K 超清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-white",
+       "sim": 1,
+       "style": "光影柔和",
+       "quality": "主体居中",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "光影柔和",
+       "q": 1,
+       "knn": 1,
+       "score": 1
+      },
+      {
+       "word": "简约高级",
+       "q": 1,
+       "knn": 0.588,
+       "score": 0.7528
+      },
+      {
+       "word": "干净极简",
+       "q": 0,
+       "knn": 0.588,
+       "score": 0.3528
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "纯白背景",
+       "q": 0.5,
+       "knn": 0.5,
+       "score": 0.7
+      },
+      {
+       "word": "无水印",
+       "q": 0.5,
+       "knn": 0.5,
+       "score": 0.7
+      },
+      {
+       "word": "8K 超清",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1368,
+    "usage": {
+     "input": 355,
+     "output": 189
+    },
+    "totalMs": 20449,
+    "okCount": 2
+   }
+  ]
+ },
+ "mug-scene__0": {
+  "subject": "白色陶瓷马克杯",
+  "scene": "mug-scene",
+  "rounds": [
+   {
+    "mode": "initial",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-scene__0-r0-i0.jpg",
+      "style": "工业硬核",
+      "quality": "4K 高清",
+      "prompt": "白色陶瓷马克杯置于深色金属台面，侧逆硬光勾勒杯身利落轮廓，背景为哑光黑钢板与铆钉细节，突出工业硬核质感，中景构图，50mm镜头，4K高清，杯面釉光清晰锐利。"
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-scene__0-r0-i2-v0.jpg",
+      "style": "工业硬核",
+      "quality": "构图和谐",
+      "prompt": "白色陶瓷马克杯居中摆放在金属工作台上，硬朗侧光与冷调阴影塑造工业硬核氛围，背景钢板铆钉有序退晕，三分法构图和谐，35mm镜头，杯体与台面比例均衡。",
+      "filled": true
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-scene__0-r0-i2.jpg",
+      "style": "北欧简约",
+      "quality": "4K 高清",
+      "prompt": "白色陶瓷马克杯放在浅色原木桌面，柔和自然光从窗侧漫入，背景为白墙与绿植虚化，呈现北欧简约气息，中景平视，50mm镜头，4K高清，釉面细腻温润。"
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-scene__0-r0-i2-v0.jpg",
+      "style": "北欧简约",
+      "quality": "构图和谐",
+      "prompt": "白色陶瓷马克杯静置浅色木桌，漫射柔光均匀铺陈，背景留白配极简绿植，北欧简约风格，居中对称构图和谐，35mm镜头，杯身与留白呼吸感平衡。",
+      "filled": true
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 14,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "日系清新",
+       "quality": "4K 高清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "复古胶片",
+       "quality": "4K 高清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "都市通勤",
+       "quality": "光影真实",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "日系清新",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "复古胶片",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "都市通勤",
+       "q": 0,
+       "knn": 0.7,
+       "score": 0.42
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "4K 高清",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "光影真实",
+       "q": 0,
+       "knn": 0.35,
+       "score": 0.21
+      },
+      {
+       "word": "场景自然",
+       "q": 0,
+       "knn": 0.297,
+       "score": 0.1782
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1408,
+    "usage": {
+     "input": 355,
+     "output": 225
+    },
+    "totalMs": 17088,
+    "okCount": 2
+   },
+   {
+    "mode": "reroll",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-scene__0-r1-i0.jpg",
+      "style": "复古胶片",
+      "quality": "无水印",
+      "prompt": "白色陶瓷马克杯置于电商主图正中，复古胶片颗粒质感，柔和侧光勾出杯身弧线，浅灰无缝背景，釉面细腻反光，50mm镜头平视构图，画面洁净无水印。"
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-scene__0-r1-i1.jpg",
+      "style": "复古胶片",
+      "quality": "光影真实",
+      "prompt": "白色陶瓷马克杯居中构图，复古胶片风格，窗光斜射形成真实投影与高光过渡，浅色木质台面衬底，陶瓷釉面质感清晰，50mm镜头平视，光影真实自然。"
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-scene__0-r1-i3-v1.jpg",
+      "style": "ins 家居风",
+      "quality": "无水印",
+      "prompt": "白色陶瓷马克杯摆在ins家居场景主图中心，米白亚麻布与绿植点缀，明亮柔光均匀铺陈，浅木桌面干净背景，釉面温润，35mm镜头微俯构图，画面无水印。",
+      "filled": true
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-scene__0-r1-i3.jpg",
+      "style": "ins 家居风",
+      "quality": "光影真实",
+      "prompt": "白色陶瓷马克杯置于ins风家居桌面，侧窗自然光落出真实阴影与杯沿高光，棉麻餐垫与散尾葵虚化背景，陶瓷细腻质感，35mm镜头微俯，光影真实有层次。"
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 15,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "日系清新",
+       "quality": "4K 高清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "复古胶片",
+       "quality": "4K 高清",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-scene",
+       "sim": 1,
+       "style": "都市通勤",
+       "quality": "光影真实",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "工业硬核",
+       "q": 1,
+       "knn": 1,
+       "score": 1
+      },
+      {
+       "word": "日系清新",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "复古胶片",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "4K 高清",
+       "q": 0.5,
+       "knn": 1,
+       "score": 1
+      },
+      {
+       "word": "光影真实",
+       "q": 0,
+       "knn": 0.233,
+       "score": 0.1398
+      },
+      {
+       "word": "场景自然",
+       "q": 0,
+       "knn": 0.198,
+       "score": 0.1188
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1761,
+    "usage": {
+     "input": 353,
+     "output": 207
+    },
+    "totalMs": 24181,
+    "okCount": 3
+   }
+  ]
+ },
+ "mug-selling__0": {
+  "subject": "白色陶瓷马克杯",
+  "scene": "mug-selling",
+  "rounds": [
+   {
+    "mode": "initial",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-selling__0-r0-i0.jpg",
+      "style": "法式优雅",
+      "quality": "无冗余元素",
+      "prompt": "法式优雅风格电商主图，白色陶瓷马克杯居中摆放于米白亚麻布面，柔和的窗侧自然光勾勒杯身圆润轮廓，背景纯净无杂物，哑光釉面质感细腻，50mm镜头平视，画面干净无冗余元素。"
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-selling__0-r0-i3-v0.jpg",
+      "style": "法式优雅",
+      "quality": "主体清晰",
+      "prompt": "法式优雅风格电商主图，白色陶瓷马克杯置于浅灰石质台面，柔光箱侧逆光打出杯口高光与杯身阴影，背景虚化留白，釉面温润反光清晰，85mm镜头微俯拍，主体清晰锐利。",
+      "filled": true
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-selling__0-r0-i0-v0.jpg",
+      "style": "高饱和亮色",
+      "quality": "无冗余元素",
+      "prompt": "高饱和亮色风格电商主图，白色陶瓷马克杯立于明黄与宝蓝撞色背景前，硬质聚光灯投射清晰投影，杯身釉面高对比反光，背景纯色无装饰，35mm镜头正面平视，画面无冗余元素。",
+      "filled": true
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-selling__0-r0-i3.jpg",
+      "style": "高饱和亮色",
+      "quality": "主体清晰",
+      "prompt": "高饱和亮色风格电商主图，白色陶瓷马克杯放在亮橙色台面，青绿背景衬托，强侧光突出杯柄与杯口轮廓，釉面反光锐利，50mm镜头略俯拍，主体清晰突出。"
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 15,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "醒目吸睛",
+       "quality": "高清画质",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "电商爆款风",
+       "quality": "高清画质",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "科技感炫酷",
+       "quality": "色彩鲜亮",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "醒目吸睛",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "电商爆款风",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "科技感炫酷",
+       "q": 0,
+       "knn": 0.7,
+       "score": 0.42
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "高清画质",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "色彩鲜亮",
+       "q": 0,
+       "knn": 0.35,
+       "score": 0.21
+      },
+      {
+       "word": "卖点醒目",
+       "q": 0,
+       "knn": 0.297,
+       "score": 0.1782
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1619,
+    "usage": {
+     "input": 358,
+     "output": 243
+    },
+    "totalMs": 21360,
+    "okCount": 2
+   },
+   {
+    "mode": "reroll",
+    "images": [
+     {
+      "index": 0,
+      "url": "data/img/mug-selling__0-r1-i0.jpg",
+      "style": "新中式典雅",
+      "quality": "边缘锐利",
+      "prompt": "白色陶瓷马克杯居中构图，电商商品主图，新中式典雅风格，青灰渐变背景配浅木台面与疏落竹影，柔和侧光勾勒杯身温润釉面，50mm镜头平视，边缘锐利清晰，杯沿与把手轮廓分明。"
+     },
+     {
+      "index": 1,
+      "url": "data/img/mug-selling__0-r1-i1.jpg",
+      "style": "新中式典雅",
+      "quality": "无水印",
+      "prompt": "白色陶瓷马克杯居中构图，电商商品主图，新中式典雅风格，青灰渐变背景配浅木台面与疏落竹影，柔光下釉面细腻过渡，50mm镜头平视，画面干净无水印，杯身纯净无杂痕。"
+     },
+     {
+      "index": 2,
+      "url": "data/img/mug-selling__0-r1-i2.jpg",
+      "style": "醒目吸睛",
+      "quality": "边缘锐利",
+      "prompt": "白色陶瓷马克杯居中构图，电商卖点突出主图，醒目吸睛风格，高饱和橙红背景配硬朗投影，强对比轮廓光打出釉面高光，35mm镜头略低角度，边缘锐利，杯型立体分明。"
+     },
+     {
+      "index": 3,
+      "url": "data/img/mug-selling__0-r1-i0-v1.jpg",
+      "style": "醒目吸睛",
+      "quality": "无水印",
+      "prompt": "白色陶瓷马克杯居中构图，电商卖点突出主图，醒目吸睛风格，明亮纯色背景配几何色块与短阴影，均匀棚拍布光突出杯身饱满弧度，35mm镜头平视，画面干净无水印。",
+      "filled": true
+     }
+    ],
+    "insight": {
+     "mode": "explore",
+     "epsilon": 0.25,
+     "knnPool": 16,
+     "neighbors": [
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "醒目吸睛",
+       "quality": "高清画质",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "电商爆款风",
+       "quality": "高清画质",
+       "signal": "download"
+      },
+      {
+       "subject": "白色陶瓷马克杯",
+       "sceneId": "mug-selling",
+       "sim": 1,
+       "style": "科技感炫酷",
+       "quality": "色彩鲜亮",
+       "signal": "like"
+      }
+     ],
+     "styleRank": [
+      {
+       "word": "法式优雅",
+       "q": 1,
+       "knn": 1,
+       "score": 1
+      },
+      {
+       "word": "醒目吸睛",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "电商爆款风",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      }
+     ],
+     "qualityRank": [
+      {
+       "word": "无冗余元素",
+       "q": 0.5,
+       "knn": 0.5,
+       "score": 0.7
+      },
+      {
+       "word": "高清画质",
+       "q": 0,
+       "knn": 1,
+       "score": 0.6
+      },
+      {
+       "word": "色彩鲜亮",
+       "q": 0,
+       "knn": 0.35,
+       "score": 0.21
+      }
+     ],
+     "rationale": "随机探索（epsilon=0.25）：给系统留出发现新偏好的机会"
+    },
+    "llmSource": "deepseek",
+    "llmMs": 1499,
+    "usage": {
+     "input": 356,
+     "output": 237
+    },
+    "totalMs": 18769,
+    "okCount": 3
+   }
+  ]
+ }
+}

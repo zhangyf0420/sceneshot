@@ -2,8 +2,8 @@
 .env
 .env.local
 
-# 运行时产物
-data/
+# 运行时产物（只忽略根目录，docs/data 是演示数据要提交）
+/data/
 node_modules/
 _shots/
 
