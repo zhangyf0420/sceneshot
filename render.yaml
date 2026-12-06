@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     region: singapore
-    buildCommand: echo "no build step"
+    buildCommand: echo skip
     startCommand: node server.mjs
     envVars:
       - key: NODE_VERSION
