@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>场景出图 · 电商文生图工作台</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="logo">场</span>
+    <div>
+      <div class="brand-name">场景出图</div>
+      <div class="brand-sub">电商文生图工作台 · 交互演示</div>
+    </div>
+  </div>
+  <div class="status">
+    <span class="badge" id="badgeLLM">…</span>
+    <span class="badge" id="badgeIMG">…</span>
+    <span class="badge" id="badgeRound">第 0 轮</span>
+  </div>
+</header>
+
+<main class="layout">
+
+  <aside class="panel">
+    <div class="field">
+      <label for="subject">① 商品主体 <span class="req">必填</span></label>
+      <input id="subject" type="text" maxlength="60" placeholder="例如：白色陶瓷马克杯" autocomplete="off">
+      <div class="hint"><span id="counter">0</span>/60 · 只写核心名词，别写形容词</div>
+      <div class="examples" id="examples"><span class="ex-label">示例主体：</span></div>
+    </div>
+
+    <div class="field">
+      <label>② 图片场景 <span class="req">必选</span></label>
+      <div class="chips" id="level1"></div>
+      <div class="chips sub" id="level2"></div>
+      <div class="hint" id="sceneHint">请先选一级场景</div>
+    </div>
+
+    <button id="generate" class="primary" disabled>✦ 立即生成 4 张</button>
+    <div class="cost" id="cost">单次成本约 —</div>
+
+    <div class="memory" id="memory" hidden>
+      <div class="memory-head">🧠 系统当前记得</div>
+      <div class="memory-body" id="memoryBody"></div>
+    </div>
+
+    <div class="sys" id="sysinfo"></div>
+  </aside>
+
+  <section class="results">
+    <div class="results-head">
+      <h2>生成结果 <span id="count"></span></h2>
+      <div class="head-actions">
+        <span class="strat" id="strategy" hidden></span>
+        <button id="reroll" class="ghost" hidden>↻ 全部换一批</button>
+      </div>
+    </div>
+
+    <div id="strategyNote" class="strategy-note" hidden></div>
+
+    <div id="empty" class="empty">
+      <div class="empty-icon">✦</div>
+      <p>左侧填写商品主体、选择场景，点击「立即生成 4 张」</p>
+      <p class="empty-sub">系统会抽 2 个风格词 + 2 个质量词交叉组合成 4 条提示词；之后每轮会参考相似用户偏好和你的反馈</p>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div class="meta-bar" id="metaBar" hidden></div>
+
+    <details class="insight" id="insight" hidden>
+      <summary>🔍 这一轮为什么推荐这些词（KNN 召回 + Q 值）</summary>
+      <div id="insightBody" class="insight-body"></div>
+    </details>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>场景出图 · 静态演示版（图片为预先生成结果）</span>
+  <span id="footNote"></span>
+</footer>
+
+<script src="static-api.js"></script>
+<script src="app.js"></script>
+<script>
+(function () {
+  var list = ['白色陶瓷马克杯'];
+  var box = document.getElementById('examples');
+  list.forEach(function (t) {
+    var c = document.createElement('span');
+    c.className = 'chip';
+    c.style.fontSize = '12px';
+    c.style.padding = '3px 10px';
+    c.textContent = t;
+    c.onclick = function () {
+      var i = document.getElementById('subject');
+      i.value = t;
+      i.dispatchEvent(new Event('input'));
+    };
+    box.appendChild(c);
+  });
+})();
+</script>
+</body>
+</html>
