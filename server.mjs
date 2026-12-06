@@ -308,7 +308,7 @@ function handleInsight(res, url) {
   });
 }
 
-const server = http.createServer(async (req, res) => {
+export async function handle(req, res) {
   const ip = (req.socket && req.socket.remoteAddress) || 'unknown';
   const url = new URL(req.url, 'http://' + (req.headers.host || 'localhost'));
   const pathname = decodeURIComponent(url.pathname);
@@ -355,11 +355,16 @@ const server = http.createServer(async (req, res) => {
   } catch (e) {
     return sendJson(res, 500, { error: String((e && e.message) || e) });
   }
-});
+}
 
 const seeded = seedIfEmpty();
 
-server.listen(CFG.port, CFG.host, () => {
+export const server = http.createServer(handle);
+
+// 只有直接运行 node server.mjs 时才监听端口（在 Vercel 上由 api/index.js 调用 handle）
+const isDirectRun = typeof process.argv[1] === 'string' && process.argv[1].endsWith('server.mjs');
+
+if (isDirectRun) server.listen(CFG.port, CFG.host, () => {
   const line = '='.repeat(62);
   console.log(line);
   console.log('场景出图 · 电商文生图工作台（本地 demo）');

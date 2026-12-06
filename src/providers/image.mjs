@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { CFG, IMG_DIR, useMockImage } from '../config.mjs';
+import { CFG, IMG_DIR, STATELESS, useMockImage } from '../config.mjs';
 
 fs.mkdirSync(IMG_DIR, { recursive: true });
 
@@ -49,7 +49,12 @@ function makeMockSvg(prompt, index) {
   ].join('');
 }
 
+const MIME_BY_EXT = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', svg: 'image/svg+xml' };
+
 async function saveBuffer(buf, ext) {
+  if (STATELESS) {
+    return 'data:' + (MIME_BY_EXT[ext] || 'image/png') + ';base64,' + buf.toString('base64');
+  }
   const name = crypto.randomUUID() + '.' + ext;
   const p = path.join(IMG_DIR, name);
   await fs.promises.writeFile(p, buf);

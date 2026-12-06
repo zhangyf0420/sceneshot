@@ -5,7 +5,13 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export const ROOT = path.resolve(__dirname, '..');
-export const DATA_DIR = path.join(ROOT, 'data');
+
+// Serverless（Vercel）没有持久磁盘：状态只放内存，图片以 data URL 内联返回
+export const STATELESS = process.env.STATELESS === '1' || !!process.env.VERCEL;
+
+export const DATA_DIR = STATELESS
+  ? path.join(process.env.TMPDIR || '/tmp', 'sceneshot')
+  : path.join(ROOT, 'data');
 export const IMG_DIR = path.join(DATA_DIR, 'images');
 
 function readEnvFile() {

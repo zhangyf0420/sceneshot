@@ -2,7 +2,7 @@
 // 全部落盘到 data/state/state.json，重启不丢
 import fs from 'node:fs';
 import path from 'node:path';
-import { DATA_DIR } from './config.mjs';
+import { DATA_DIR, STATELESS } from './config.mjs';
 
 const DIR = path.join(DATA_DIR, 'state');
 const FILE = path.join(DIR, 'state.json');
@@ -30,6 +30,7 @@ export const DB = load();
 
 let timer = null;
 export function save() {
+  if (STATELESS) return; // 无状态模式：只保留内存副本
   if (timer) return;
   timer = setTimeout(() => {
     timer = null;
