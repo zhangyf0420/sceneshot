@@ -1,6 +1,11 @@
 // 场景出图 · 电商文生图工作台（本地 demo）
 // 零依赖：只用 Node 内置模块。Node >= 18
 // 三大算法都在这一层：KNN(src/knn.mjs) / 记忆(src/session.mjs) / 强化学习(src/rl.mjs)
+import dns from 'node:dns';
+
+// 部分网络环境下 IPv6 无出口，走 AAAA 记录会连接超时；优先解析 IPv4
+try { dns.setDefaultResultOrder('ipv4first'); } catch (e) { /* 低版本 Node 忽略 */ }
+
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
